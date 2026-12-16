@@ -1048,7 +1048,7 @@ const Slide1: React.FC<CaroselloProps & { indice: number }> = ({ stile, slide, i
               )}
             </div>
           </div>
-          {/* nome lungo ("… Sblocco Schiena di Emergenza"): più piccolo per restare su una riga */}
+          {/* nome lungo ("Video Guida per la schiena bloccata"): più piccolo per restare su una riga */}
           <div style={{ textWrap: "pretty", flex: "none", color: NAVY_800, fontSize: g.nome.length > 32 ? 37 : 44, fontWeight: 800, lineHeight: 1.1, marginTop: 24, letterSpacing: g.nome.length > 32 ? "-0.02em" : undefined }}>{g.nome}</div>
           <div style={{ textWrap: "pretty", flex: "none", color: SLATE_600, fontSize: 32, fontWeight: 500, lineHeight: 1.3, marginTop: 8 }}>{g.contenuto}</div>
           <div style={{ flex: "none", display: "inline-flex", alignItems: "center", gap: 14, marginTop: 30, background: BRAND_700, color: "white", fontSize: 40, fontWeight: 800, padding: "20px 30px 20px 36px", borderRadius: 14 }}>
